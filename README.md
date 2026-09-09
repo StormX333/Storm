@@ -44,11 +44,36 @@
 - Встроенный терминал: `Ctrl` +  ` `` `
 
 Мой любимый стартовый bash-скрипт для быстрого развертывания проекта:
-<div><kbd>#!/usr/bin/env bash <br>
-# Быстрое создание структуры учебного проекта <br>
-mkdir -p src/{styles,scripts,assets} docs <br>
-touch src/index.html src/styles/main.css src/scripts/app.js docs/README.md <br>
-echo "Каркас проекта успешно развернут! <kbd><div> 
->[!warning]
->Никогда не коммитьте системные файлы Windows (Thumbs.db, desktop.ini) и файлы окружения (.env) в открытый репозиторий! Всегда добавляйте их в .gitignore.
+Мой любимый стартовый bash-скрипт для быстрого развертывания проекта:
 
+```bash
+#!/usr/bin/env bash
+# Быстрое создание структуры учебного проекта
+mkdir -p src/{styles,scripts,assets} docs
+touch src/index.html src/styles/main.css src/scripts/app.js docs/README.md
+echo "Каркас проекта успешно развернут!"
+```
+>[!WARNING]
+Никогда не коммитьте системные файлы Windows (`Thumbs.db`, `desktop.ini`) и файлы окружения (`.env`) в открытый репозиторий! Всегда добавляйте их в `.gitignore`.
+## Системная конфигурация
+<details>
+<summary><strong>Нажмите, чтобы посмотреть параметры рабочей станции разработчика</strong></summary>
+
+<pre>
+  Окружение:
+  ОС: Windows 11 Pro (x64)
+  Эмулятор: Git Bash 2.45 (MinGW64)
+  Шрифт редактора: JetBrains Mono
+  Тема VS Code: GitHub Dark Default
+</details>
+</pre>
+
+
+# Контакты для связи
+
+[![GitHub](https://img.shields.io/badge/GITHUB-PROFILE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com)
+[![Telegram](https://img.shields.io/badge/TELEGRAM-КАНАЛ-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+[![Email](https://img.shields.io/badge/EMAIL-НАПИСАТЬ-D14836?style=for-the-badge&logo=gmail&logoColor=white)
+- Учебное заведение: Санкт-Петербургский институт экономики и управления
+- Группа: И12-25-9Б
+- Прямая почта: student@college.edu
