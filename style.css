@@ -1,0 +1,189 @@
+/* Сброс стандартных отступов и режим расчёта размеров border-box */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Фон страницы и базовая типографика */
+body {
+  background-color: #0f141c;
+  font-family: Arial, "Helvetica Neue", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #374151;
+  padding: 30px 16px;
+}
+
+/* Лист резюме: ограничение ширины, центрирование, тень */
+.cv-paper {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6), 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* Тёмная шапка: монограмма и имя */
+.cv-header {
+  background-color: #3b3f46;
+  border-bottom: 3px solid #2d3137;
+  padding: 34px 35px 33px;
+  text-align: right;
+}
+
+.monogram {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 1;
+  letter-spacing: 1px;
+  color: #cbd5e1;
+  padding-bottom: 16px;
+}
+
+.full-name {
+  font-size: 32px;
+  font-weight: normal;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #e2e8f0;
+  border-top: 1px solid #6b7280;
+  border-bottom: 1px solid #6b7280;
+  padding: 19px 0 20px;
+}
+
+.first-name {
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* Две колонки: боковая панель и основной контент */
+.cv-body {
+  display: flex;
+  min-height: 552px;
+}
+
+.sidebar {
+  width: 263px;
+  flex-shrink: 0;
+  background-color: #6a645f;
+  color: #f3f4f6;
+  padding: 27px 24px 40px;
+}
+
+/* Круглая фотография профиля */
+.avatar {
+  display: block;
+  width: 162px;
+  height: 162px;
+  margin: 0 auto 31px;
+  border-radius: 50%;
+  border: 6px solid #4a4440;
+  object-fit: cover;
+}
+
+.sidebar-title {
+  font-size: 14px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #d1d5db;
+  border-bottom: 1px solid #847e79;
+  padding-bottom: 6px;
+  margin-bottom: 17px;
+}
+
+/* Контакты в боковой колонке */
+.contact-list {
+  list-style: none;
+}
+
+.contact-item {
+  margin-bottom: 18px;
+}
+
+.contact-item:last-child {
+  margin-bottom: 0;
+}
+
+.contact-label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.5;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  color: #f3f4f6;
+  margin-bottom: 2px;
+}
+
+.contact-value,
+.contact-link {
+  display: block;
+  font-size: 15px;
+  line-height: 20px;
+  color: #e5e7eb;
+  overflow-wrap: anywhere;
+}
+
+.contact-link {
+  width: fit-content;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.contact-link:hover {
+  color: #ffffff;
+  border-bottom-color: #ffffff;
+}
+
+/* Правая колонка: «О себе» и «Ключевые навыки» */
+.content {
+  flex: 1;
+  padding: 36px 30px 40px;
+}
+
+.section-title {
+  font-size: 18px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #3b3f46;
+  border-bottom: 2px solid #6a645f;
+  padding-bottom: 5px;
+  margin-bottom: 16px;
+}
+
+.about-text {
+  line-height: 26px;
+  color: #374151;
+  margin-bottom: 23px;
+}
+
+/* Список навыков с кастомными маркерами-галочками */
+.skills-list {
+  list-style-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Crect x='1.5' y='1.5' width='12' height='12' rx='2' fill='none' stroke='%23a8a8a8' stroke-width='1.4'/%3E%3Cpath d='M4.3 7.8l2.3 2.3 4.4-4.9' fill='none' stroke='%23a8a8a8' stroke-width='1.4'/%3E%3C/svg%3E");
+  padding-left: 26px;
+  color: #4b5563;
+}
+
+.skills-list li {
+  line-height: 25px;
+}
+
+/* Адаптация под узкие экраны (телефон) */
+@media (max-width: 640px) {
+  .cv-body {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .full-name {
+    font-size: 24px;
+  }
+}
